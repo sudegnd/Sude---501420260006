@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\caption{Veri setlerinin ham dosyalardan ölçülen özeti}
+\label{tab:data}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l c c}
+\toprule
+Özellik & Golub & GSE7186 \\
+\midrule
+Kaynak & Kaggle crawford/gene-expression; DOI 10.1126/science.286.5439.531 & NCBI GEO GSE7186; DOI 10.1038/sj.leu.2404688 \\
+Platform & Affymetrix Hu6800 (HuGeneFL) & GPL4861 Swegene cDNA (iki kanal) \\
+Ölçek & Ham sinyal + P/A/M call & Normalize log2 oran \\
+n & 72 & 121 \\
+p (modele giren) & 7071 (AFFX hariç) & 21370 \\
+Sınıflar & ALL 47 / AML 25 & B-ALL 87 + T-ALL 11 / AML 23 \\
+Eksik (\%) & 0.00 & 7.19 \\
+Negatif (\%) & 28.67 & 52.70 \\
+Bölünme & 38/34 + 5$\times$5 CV & 5$\times$5 CV \\
+\bottomrule
+\end{tabular}
+\end{table}

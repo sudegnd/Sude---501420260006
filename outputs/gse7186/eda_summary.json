@@ -1,0 +1,174 @@
+{
+  "n_samples": 121,
+  "n_probes": 21370,
+  "p_over_n": 176.6,
+  "n_normal_bm_removed": 6,
+  "n_control_spots_removed": 0,
+  "gpl4861_n_spots": 27498,
+  "gpl4861_type_counts": {
+    "cDNA_clone": 27172,
+    "cDNA_landinglight": 192,
+    "bos": 134
+  },
+  "gpl4861_columns": [
+    "ReporterID",
+    "TYPE",
+    "CLONE_ID",
+    "SPOT_ID",
+    "ARRAY_BLOCK",
+    "ARRAY_COLUMN",
+    "ARRAY_ROW"
+  ],
+  "gene_symbol_columns": [],
+  "cross_platform_mapping_possible": false,
+  "quality": {
+    "pct_missing": 7.189695912629507,
+    "n_inf": 0,
+    "pct_negative": 52.69659367771716,
+    "n_outside_3iqr": 4385,
+    "n_probes_missing_gt_20pct": 2841,
+    "n_probes_no_missing": 9286,
+    "pct_missing_per_sample_max": 24.277023865231634
+  },
+  "class_distribution": {
+    "B-ALL": 87,
+    "AML": 23,
+    "T-ALL": 11,
+    "ALL": 98,
+    "aml_pct": 19.00826446280992
+  },
+  "descriptive_log_ratio": {
+    "ALL": {
+      "n_values": 1939502,
+      "mean": -0.0557786518223163,
+      "std": 0.8658527064972215,
+      "median": -0.043991132094520505,
+      "min": -9.4638170006854,
+      "max": 8.9445867601315,
+      "skewness": -0.08122111932562096,
+      "kurtosis": 4.26712105334571
+    },
+    "AML": {
+      "n_values": 460359,
+      "mean": -0.02325340579185093,
+      "std": 0.8992414614781298,
+      "median": -0.040609995607382,
+      "min": -10.643775601911,
+      "max": 9.5609146127936,
+      "skewness": 0.24825416901065556,
+      "kurtosis": 4.963614984096399
+    },
+    "all": {
+      "n_values": 2399861,
+      "mean": -0.049539419742900444,
+      "std": 0.8724504526139448,
+      "median": -0.043339579158798,
+      "min": -10.643775601911,
+      "max": 9.5609146127936,
+      "skewness": -0.010670347519357916,
+      "kurtosis": 4.431005991662588
+    }
+  },
+  "dimensionality_reduction": {
+    "pca_explained_variance_ratio": [
+      0.10580369658779547,
+      0.07440600903489294,
+      0.06336867836153821,
+      0.049168449171523555,
+      0.04439690417039246,
+      0.03571299884513181,
+      0.030886739004330876,
+      0.026411621426623524,
+      0.024247713099484633,
+      0.021710921116451166
+    ],
+    "pca_cum_var_10": 0.47611373081816466,
+    "silhouette_pca2_class": 0.36276374932401556,
+    "silhouette_tsne_perp5": 0.38649359345436096,
+    "silhouette_tsne_perp15": 0.3888174593448639,
+    "silhouette_tsne_perp30": 0.34849750995635986
+  },
+  "discriminative": {
+    "n_fdr_lt_0.05": 8662,
+    "top40_max_fdr": 4.619291694073005e-12,
+    "top10": [
+      {
+        "probe": "5076",
+        "clone_id": "IMAGE:1917430",
+        "delta_AML_minus_ALL": 3.8606002053147064,
+        "t": 17.817473988331997,
+        "fdr_welch": 4.486491352730056e-21
+      },
+      {
+        "probe": "3512",
+        "clone_id": "IMAGE:949938",
+        "delta_AML_minus_ALL": 3.7255567383038883,
+        "t": 17.664419045381543,
+        "fdr_welch": 9.334220697056604e-18
+      },
+      {
+        "probe": "10921",
+        "clone_id": "IMAGE:741831",
+        "delta_AML_minus_ALL": 2.546176776416952,
+        "t": 16.896009446521592,
+        "fdr_welch": 6.332543167537703e-19
+      },
+      {
+        "probe": "26741",
+        "clone_id": "IMAGE:130895",
+        "delta_AML_minus_ALL": 2.1062151377950853,
+        "t": 16.7429463839981,
+        "fdr_welch": 3.792208438405177e-23
+      },
+      {
+        "probe": "23899",
+        "clone_id": "IMAGE:2512080",
+        "delta_AML_minus_ALL": 3.641600660192589,
+        "t": 16.69600612278178,
+        "fdr_welch": 3.0667721163919793e-15
+      },
+      {
+        "probe": "21029",
+        "clone_id": "IMAGE:2493796",
+        "delta_AML_minus_ALL": 2.5317684868635153,
+        "t": 16.541996454857358,
+        "fdr_welch": 8.056467732923994e-19
+      },
+      {
+        "probe": "12862",
+        "clone_id": "IMAGE:1473289",
+        "delta_AML_minus_ALL": 2.6565479551046294,
+        "t": 16.26609854267704,
+        "fdr_welch": 1.1245323330710684e-15
+      },
+      {
+        "probe": "1320",
+        "clone_id": "IMAGE:788355",
+        "delta_AML_minus_ALL": -2.9449272281008927,
+        "t": -16.048953948898838,
+        "fdr_welch": 4.38285662615347e-27
+      },
+      {
+        "probe": "5988",
+        "clone_id": "IMAGE:1474955",
+        "delta_AML_minus_ALL": 2.6471187373375784,
+        "t": 15.98720640464894,
+        "fdr_welch": 7.714593070512805e-15
+      },
+      {
+        "probe": "20934",
+        "clone_id": "IMAGE:809421",
+        "delta_AML_minus_ALL": 2.9810428722714475,
+        "t": 15.857266409568101,
+        "fdr_welch": 8.79528773987729e-24
+      }
+    ]
+  },
+  "clustering": {
+    "ARI_ward_all_probes": 0.6889926532011053
+  },
+  "limitations": [
+    "GEO verisi yazarlarca normalize edilmis log2 oran (Cy5/Cy3, Stratagene Universal Human Reference) olcegindedir; bu normalizasyon CV disinda yapilmistir.",
+    "GPL4861 anotasyonunda gen sembolu/Entrez sutunu yoktur (yalniz IMAGE klon ID); Golub ile ortak gen eslemesi yapilmamis, veri setleri ayri analiz edilmistir."
+  ]
+}

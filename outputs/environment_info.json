@@ -1,0 +1,30 @@
+{
+  "python": "3.14.5",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "cpu_count": 12,
+  "packages": {
+    "kagglehub": "1.0.3",
+    "requests": "2.34.2",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.10.9",
+    "seaborn": "0.13.2",
+    "joblib": "1.5.3",
+    "imblearn": "0.14.2",
+    "optuna": "5.1.0",
+    "shap": "0.54.1",
+    "torch": "2.16.0+cpu"
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "torch_cuda": false
+}

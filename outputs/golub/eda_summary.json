@@ -1,0 +1,216 @@
+{
+  "n_samples": 72,
+  "n_probes": 7129,
+  "p_over_n": 99.0,
+  "quality": {
+    "n_nan": 0,
+    "n_inf": 0,
+    "pct_negative": 28.67279188291953,
+    "pct_below_20": 32.72178582004644,
+    "n_above_16000": 4259,
+    "n_outside_3iqr": 4662,
+    "n_affx_controls": 58,
+    "min": -28400.0,
+    "max": 71369.0
+  },
+  "calls": {
+    "pct_A": 70.16314427767647,
+    "pct_P": 28.225090007948754,
+    "pct_M": 1.6117657143747761,
+    "median_signal_A": 33.0,
+    "median_signal_P": 662.0,
+    "median_signal_M": 251.0,
+    "n_genes_present_le5pct": 2996,
+    "n_genes_present_ge95pct": 567
+  },
+  "class_distribution": {
+    "ALL": 47,
+    "AML": 25,
+    "train_ALL": 27,
+    "train_AML": 11,
+    "test_ALL": 20,
+    "test_AML": 14,
+    "aml_pct_train": 28.947368421052634,
+    "aml_pct_test": 41.17647058823529,
+    "chi2_p_train_vs_test": 0.4008036207529434
+  },
+  "descriptive": {
+    "raw_ALL": {
+      "n_values": 332337,
+      "mean": 603.1599280248663,
+      "std": 2362.8774020608957,
+      "median": 120.0,
+      "min": -27570.0,
+      "max": 64015.0,
+      "skewness": 7.132435593911223,
+      "kurtosis": 65.0262854859529
+    },
+    "raw_AML": {
+      "n_values": 176775,
+      "mean": 619.6418271814454,
+      "std": 2459.121738792873,
+      "median": 122.0,
+      "min": -28400.0,
+      "max": 71369.0,
+      "skewness": 7.243975079056359,
+      "kurtosis": 72.21450522001096
+    },
+    "raw_all": {
+      "n_values": 509112,
+      "mean": 608.8828096764563,
+      "std": 2396.74404708673,
+      "median": 121.0,
+      "min": -28400.0,
+      "max": 71369.0,
+      "skewness": 7.178471641129521,
+      "kurtosis": 67.8977422531122
+    },
+    "clip_log2_ALL": {
+      "n_values": 332337,
+      "mean": 6.9667076540457415,
+      "std": 2.442390905102215,
+      "median": 6.906890595608519,
+      "min": 4.321928094887363,
+      "max": 13.965784284662087,
+      "skewness": 0.5426416043334299,
+      "kurtosis": -0.4971521970321078
+    },
+    "clip_log2_AML": {
+      "n_values": 176775,
+      "mean": 6.986638386291193,
+      "std": 2.475280470089527,
+      "median": 6.930737337562887,
+      "min": 4.321928094887363,
+      "max": 13.965784284662087,
+      "skewness": 0.5316107709121067,
+      "kurtosis": -0.5531458328678367
+    },
+    "clip_log2_all": {
+      "n_values": 509112,
+      "mean": 6.973628047186525,
+      "std": 2.45387676810868,
+      "median": 6.918863237274595,
+      "min": 4.321928094887363,
+      "max": 13.965784284662087,
+      "skewness": 0.5388797975812423,
+      "kurtosis": -0.5167787949106555
+    }
+  },
+  "pct_at_floor_after_clip": 32.769606687722934,
+  "dimensionality_reduction": {
+    "pca_explained_variance_ratio": [
+      0.1155556551549085,
+      0.07924595897335958,
+      0.044381635557282806,
+      0.03610097827057884,
+      0.031379109002068126,
+      0.029272038082538383,
+      0.02367750754330694,
+      0.02310466386500644,
+      0.02177458351474357,
+      0.019544202471417863
+    ],
+    "pca_cum_var_10": 0.42403633243521105,
+    "silhouette_pca2_class": 0.11158343605822248,
+    "silhouette_tsne_perp5": 0.23532724380493164,
+    "silhouette_tsne_perp15": 0.13684557378292084,
+    "silhouette_tsne_perp30": 0.20522171258926392,
+    "silhouette_pca2_train_test": 0.05293773909778244
+  },
+  "discriminative": {
+    "n_fdr_lt_0.05": 987,
+    "top40_max_fdr": 1.2846571012441385e-06,
+    "top10": [
+      {
+        "probe": "U46499_at",
+        "description": "GLUTATHIONE S-TRANSFERASE; MICROSOMAL",
+        "delta_AML_minus_ALL": 4.1015894606953145,
+        "t": 13.4770842893847,
+        "fdr_welch": 1.0178980431045382e-15
+      },
+      {
+        "probe": "M27891_at",
+        "description": "CST3 Cystatin C (amyloid angiopathy and cerebral hemorrhage)",
+        "delta_AML_minus_ALL": 5.820855705291452,
+        "t": 12.441557625025746,
+        "fdr_welch": 1.889275081027972e-14
+      },
+      {
+        "probe": "M31523_at",
+        "description": "TCF3 Transcription factor 3 (E2A immunoglobulin enhancer binding factors E12/E47)",
+        "delta_AML_minus_ALL": -2.073777448349471,
+        "t": -11.784266586963913,
+        "fdr_welch": 8.13214514397269e-14
+      },
+      {
+        "probe": "M23197_at",
+        "description": "CD33 CD33 antigen (differentiation antigen)",
+        "delta_AML_minus_ALL": 2.2584314808127424,
+        "t": 11.257221385524394,
+        "fdr_welch": 2.1984397625011296e-11
+      },
+      {
+        "probe": "M84526_at",
+        "description": "DF D component of complement (adipsin)",
+        "delta_AML_minus_ALL": 6.549472154399129,
+        "t": 11.09138146501951,
+        "fdr_welch": 6.66932210258125e-09
+      },
+      {
+        "probe": "X95735_at",
+        "description": "Zyxin",
+        "delta_AML_minus_ALL": 3.8334274731253695,
+        "t": 11.017652572122422,
+        "fdr_welch": 2.055784802117055e-13
+      },
+      {
+        "probe": "L09209_s_at",
+        "description": "APLP2 Amyloid beta (A4) precursor-like protein 2",
+        "delta_AML_minus_ALL": 2.768078297696423,
+        "t": 9.621936127214658,
+        "fdr_welch": 2.2774534244084894e-11
+      },
+      {
+        "probe": "Z49194_at",
+        "description": "OBF-1 mRNA for octamer binding factor 1",
+        "delta_AML_minus_ALL": -3.08604100466626,
+        "t": -9.595636673768833,
+        "fdr_welch": 4.718172245196643e-10
+      },
+      {
+        "probe": "M11722_at",
+        "description": "Terminal transferase mRNA",
+        "delta_AML_minus_ALL": -4.435170687103808,
+        "t": -9.366092421854885,
+        "fdr_welch": 7.183764180626727e-10
+      },
+      {
+        "probe": "D88422_at",
+        "description": "CYSTATIN A",
+        "delta_AML_minus_ALL": 3.7776650719802305,
+        "t": 9.307190707385102,
+        "fdr_welch": 1.0499345870205288e-08
+      }
+    ]
+  },
+  "clustering": {
+    "ARI_ward_all_genes": -0.023708427333685868,
+    "ARI_ward_top40_genes_optimistic": 0.836189355707607
+  },
+  "train_test_shift": {
+    "all": {
+      "n": 72,
+      "domain_auc": 0.8164086687306501
+    },
+    "ALL": {
+      "n": 47,
+      "n_genes_fdr_lt_0.05": 537,
+      "domain_auc": 0.8033333333333333
+    },
+    "AML": {
+      "n": 25,
+      "n_genes_fdr_lt_0.05": 0,
+      "domain_auc": 0.7532467532467533
+    }
+  }
+}

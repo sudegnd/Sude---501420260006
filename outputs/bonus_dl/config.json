@@ -1,0 +1,22 @@
+{
+  "grid": {
+    "k": [
+      50,
+      200
+    ],
+    "dropout": [
+      0.3,
+      0.5
+    ],
+    "weight_decay": [
+      0.0001,
+      0.01
+    ]
+  },
+  "max_epochs": 100,
+  "patience": 12,
+  "batch": 16,
+  "lr": 0.001,
+  "device": "cpu",
+  "architecture": "k-128-LN-ReLU-Drop-32-LN-ReLU-Drop-1"
+}

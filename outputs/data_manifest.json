@@ -1,0 +1,32 @@
+[
+  {
+    "file": "data/raw/golub/actual.csv",
+    "url": "https://www.kaggle.com/datasets/crawford/gene-expression",
+    "bytes": 511,
+    "sha256": "af291eced4116e257af0b73043e83b55d9b42f0d815440a4c5bc72424d2f44e1"
+  },
+  {
+    "file": "data/raw/golub/data_set_ALL_AML_train.csv",
+    "url": "https://www.kaggle.com/datasets/crawford/gene-expression",
+    "bytes": 2039681,
+    "sha256": "697e46bc396878dcd735a28cf56f04dd7be82d7e35a05c96a104a314c15b6f0b"
+  },
+  {
+    "file": "data/raw/golub/data_set_ALL_AML_independent.csv",
+    "url": "https://www.kaggle.com/datasets/crawford/gene-expression",
+    "bytes": 1860352,
+    "sha256": "d89649c714ae356ff3f9ea79aef024e3932096d71b72600592c0baaef830de6c"
+  },
+  {
+    "file": "data/raw/gse7186/GSE7186_series_matrix.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE7nnn/GSE7186/matrix/GSE7186_series_matrix.txt.gz",
+    "bytes": 20235477,
+    "sha256": "1ec441883f6be73b1c46c062cbee94c886fff3b6720e83a6d53a843c13344f93"
+  },
+  {
+    "file": "data/raw/gse7186/GPL4861_family.soft.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL4nnn/GPL4861/soft/GPL4861_family.soft.gz",
+    "bytes": 36899765,
+    "sha256": "5657f8d19c130eb2d0e8df8ce802842d5674428951f7696e24abc7e704a58ab6"
+  }
+]
