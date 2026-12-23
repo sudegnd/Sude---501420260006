@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{Golub 38/34: zorunlu metrikler}
+\label{tab:metricsA}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l c c c c c c c c}
+\toprule
+Model & Accuracy & Balanced Acc. & Precision & Recall (Sens.) & Specificity & F1 & ROC-AUC & PR-AUC \\
+\midrule
+DT (referans) & 0.912 & 0.914 & 0.867 & \textbf{0.929} & 0.900 & 0.897 & 0.914 & 0.834 \\
+LR-EN & \textbf{0.971} & \textbf{0.964} & \textbf{1.000} & \textbf{0.929} & \textbf{1.000} & \textbf{0.963} & \textbf{1.000} & \textbf{1.000} \\
+SVM & 0.912 & 0.893 & \textbf{1.000} & 0.786 & \textbf{1.000} & 0.880 & 0.996 & 0.995 \\
+RF & 0.824 & 0.786 & \textbf{1.000} & 0.571 & \textbf{1.000} & 0.727 & 0.996 & 0.995 \\
+MLP (B1) & \textbf{0.971} & \textbf{0.964} & \textbf{1.000} & \textbf{0.929} & \textbf{1.000} & \textbf{0.963} & \textbf{1.000} & \textbf{1.000} \\
+\bottomrule
+\end{tabular}
+\end{table}

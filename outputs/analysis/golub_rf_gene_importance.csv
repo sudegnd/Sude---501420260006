@@ -1,0 +1,206 @@
+probe,top50_freq_pct,mean_impurity_imp,mean_perm_auc_drop,description
+U46499_at,100.0,0.028409167144004356,0.00034666666666666667,GLUTATHIONE S-TRANSFERASE; MICROSOMAL
+M23197_at,100.0,0.024982261324507076,4.444444444444429e-05,CD33 CD33 antigen (differentiation antigen)
+X95735_at,92.0,0.02328641428463805,0.0,Zyxin
+M27891_at,100.0,0.023273167184771338,0.0004977777777777779,CST3 Cystatin C (amyloid angiopathy and cerebral hemorrhage)
+L09209_s_at,96.0,0.02323791777518319,0.00026666666666666614,APLP2 Amyloid beta (A4) precursor-like protein 2
+M31523_at,100.0,0.021269751961504303,0.0,TCF3 Transcription factor 3 (E2A immunoglobulin enhancer binding factors E12/E47)
+M92287_at,100.0,0.01751142721532593,0.0005333333333333323,CCND3 Cyclin D3
+M11722_at,92.0,0.016236131849030725,0.0,Terminal transferase mRNA
+D88422_at,96.0,0.01595843136839159,0.0001333333333333333,CYSTATIN A
+X59417_at,92.0,0.01347751190461296,0.0,PROTEASOME IOTA CHAIN
+X62654_rna1_at,88.0,0.012962624604280586,0.0,ME491  gene extracted from H.sapiens gene for Me491/CD63 antigen
+M84526_at,92.0,0.01265651018777268,0.0,DF D component of complement (adipsin)
+M83652_s_at,80.0,0.011614024450815752,0.0,PFC Properdin P factor; complement
+M63138_at,80.0,0.011581769349554082,0.0,CTSD Cathepsin D (lysosomal aspartyl protease)
+J05243_at,84.0,0.011468162602494017,0.0,SPTAN1 Spectrin; alpha; non-erythrocytic 1 (alpha-fodrin)
+M63379_at,88.0,0.009315685195029231,0.0,CLU Clusterin (complement lysis inhibitor; testosterone-repressed prostate message 2; apolipoprotein J)
+D88270_at,72.0,0.008411842386038629,0.0,GB DEF = (lambda) DNA for immunoglobin light chain
+M96326_rna1_at,84.0,0.00823522491507789,0.0,Azurocidin gene
+X62320_at,76.0,0.00808164978850472,0.0,GRN Granulin
+X61587_at,76.0,0.00807612984597458,0.0,ARHG Ras homolog gene family; member G (rho G)
+U05259_rna1_at,76.0,0.007324926849280375,0.0,MB-1 gene
+HG1612-HT1612_at,64.0,0.006232245725866643,8.888888888888858e-05,Macmarcks
+X17042_at,64.0,0.006122528187319041,0.0,PRG1 Proteoglycan 1; secretory granule
+M31211_s_at,72.0,0.006029113102066652,0.0,MYL1 Myosin light chain (alkali)
+X52056_at,76.0,0.00582585499360484,0.0,SPI1 Spleen focus forming virus (SFFV) proviral integration oncogene spi1
+Z15115_at,68.0,0.005689724852623756,0.0,TOP2B Topoisomerase (DNA) II beta (180kD)
+M55150_at,68.0,0.005322875861325818,0.0,FAH Fumarylacetoacetate
+M22960_at,60.0,0.00512187226985312,0.0,PPGB Protective protein for beta-galactosidase (galactosialidosis)
+L47738_at,60.0,0.004918843127340955,0.0,Inducible protein mRNA
+X85116_rna1_s_at,60.0,0.004781962815077377,0.0,Epb72 gene exon 1
+M93056_at,64.0,0.004767671581409163,0.0,LEUKOCYTE ELASTASE INHIBITOR
+M16038_at,48.0,0.004493979073883758,0.0,LYN V-yes-1 Yamaguchi sarcoma viral related oncogene homolog
+M31303_rna1_at,48.0,0.004482228364981609,0.0,Oncoprotein 18 (Op18) gene
+X70297_at,52.0,0.003975823133414123,0.0,CHRNA7 Cholinergic receptor; nicotinic; alpha polypeptide 7
+M19507_at,48.0,0.003942904029412229,0.0,MPO Myeloperoxidase
+X07743_at,56.0,0.003612982503511805,0.0,PLECKSTRIN
+U22376_cds2_s_at,52.0,0.0035789576776304637,0.0,C-myb gene extracted from Human (c-myb) gene; complete primary cds; and five complete alternatively spliced cds
+M33195_at,44.0,0.0035103571128105,0.0,Fc-epsilon-receptor gamma-chain mRNA
+D14664_at,48.0,0.00345188282111493,0.0,KIAA0022 gene
+X90858_at,40.0,0.003438505852339053,0.0,Uridine phosphorylase
+X98411_at,44.0,0.0034219601394806514,0.0,GB DEF = Myosin-IE
+S82470_at,32.0,0.0033648132255785458,0.0,BB1
+M29696_at,44.0,0.003028076868172056,0.0,IL7R Interleukin 7 receptor
+M14636_at,40.0,0.0030014641884454946,0.0,PYGL Glycogen phosphorylase L (liver form)
+M89957_at,40.0,0.002971426637501945,0.0,IGB Immunoglobulin-associated beta (B29)
+X64072_s_at,40.0,0.00294020060874227,0.0,SELL Leukocyte adhesion protein beta subunit
+U29175_at,40.0,0.0029258819140621493,0.0,Transcriptional activator hSNF2b
+M83667_rna1_s_at,28.0,0.002835168413955652,0.0,NF-IL6-beta protein mRNA
+M29474_at,28.0,0.0026763164524643518,0.0,Recombination activating protein (RAG-1) gene
+X82240_rna1_at,40.0,0.0026302389497234006,0.0,TCL1 gene (T cell leukemia) extracted from H.sapiens mRNA for Tcell leukemia/lymphoma 1
+X16546_at,36.0,0.002538066715283455,0.0,RNS2 Ribonuclease 2 (eosinophil-derived neurotoxin; EDN)
+M84371_rna1_s_at,40.0,0.0025062479267075376,0.0,CD19 gene
+X66401_cds1_at,32.0,0.002474975702646648,0.0,LMP2 gene extracted from H.sapiens genes TAP1; TAP2; LMP2; LMP7 and DOB
+D63880_at,36.0,0.002409822638182678,0.0,KIAA0159 gene
+X97267_rna1_s_at,36.0,0.002307992942577237,0.0,LPAP gene
+Y07604_at,28.0,0.002141053067921428,0.0,Nucleoside-diphosphate kinase
+S50223_at,32.0,0.0021394637397390633,0.0,HKR-T1
+Z49194_at,32.0,0.0021048232431048588,0.0,OBF-1 mRNA for octamer binding factor 1
+M12959_s_at,32.0,0.0019348907846080832,0.0,TCRA T cell receptor alpha-chain
+M13792_at,24.0,0.0017601145912308795,0.0,ADA Adenosine deaminase
+U57721_at,24.0,0.0016655186563482084,0.0,L-kynurenine hydrolase mRNA
+M63959_at,28.0,0.0015391093002033182,0.0,LRPAP1 Low density lipoprotein-related protein-associated protein 1 (alpha-2-macroglobulin receptor-associated protein 1
+M11147_at,24.0,0.0015279463441757123,0.0,FTL Ferritin; light polypeptide
+HG3494-HT3688_at,24.0,0.0015187661599692743,0.0,Nuclear Factor Nf-Il6
+J03801_f_at,24.0,0.0015093435724946225,0.0,LYZ Lysozyme
+M65214_s_at,24.0,0.0014736953216345644,0.0,TCF3 Transcription factor 3 (E2A immunoglobulin enhancer binding factors E12/E47)
+M54995_at,20.0,0.001393757460164437,0.0,PPBP Connective tissue activation peptide III
+U49020_cds2_s_at,24.0,0.001371060436572495,0.0,MEF2A gene (myocyte-specific enhancer factor 2A; C9 form) extracted from Human myocyte-specific enhancer factor 2A (MEF2A) gene; first coding
+U16954_at,24.0,0.001353113352776905,0.0,(AF1q) mRNA
+M32304_s_at,20.0,0.0013452642554047454,0.0,TIMP2 Tissue inhibitor of metalloproteinase 2
+M62762_at,16.0,0.0013264449000989803,0.0,ATP6C Vacuolar H+ ATPase proton channel subunit
+M27783_s_at,24.0,0.0012858715811509803,0.0,ELA2 Elastatse 2; neutrophil
+U72621_at,24.0,0.001284729739484008,0.0,LOT1 mRNA
+U50136_rna1_at,20.0,0.0012558811808876013,0.0,Leukotriene C4 synthase (LTC4S) gene
+M63838_s_at,20.0,0.0012375886375045133,0.0,Interferon-gamma induced protein (IFI 16) gene
+U02020_at,16.0,0.001194975233268832,0.0,Pre-B cell enhancing factor (PBEF) mRNA
+M28170_at,20.0,0.0011816496625920655,0.0,CD19 CD19 antigen
+M13690_s_at,16.0,0.0011750960110945119,0.0,C1NH Complement component 1 inhibitor (angioedema; hereditary)
+X05908_at,20.0,0.0011535986989906826,0.0,ANX1 Annexin I (lipocortin I)
+J02783_at,20.0,0.001152102349894072,0.0,P4HB Procollagen-proline; 2-oxoglutarate 4-dioxygenase (proline 4-hydroxylase); beta polypeptide (protein disulfide isomerase; thyroid hormone binding protein p55)
+HG2788-HT2896_at,16.0,0.0011409121507285904,0.0,Calcyclin
+U70063_at,12.0,0.0011396716544499032,0.0,Acid ceramidase mRNA
+X51521_at,16.0,0.0010678529935839113,0.0,VIL2 Villin 2 (ezrin)
+M81695_s_at,12.0,0.0010665980170710737,0.0,ITGAX Integrin; alpha X (antigen CD11C (p150); alpha polypeptide)
+D49950_at,16.0,0.0010619914633473065,0.0,Liver mRNA for interferon-gamma inducing factor(IGIF)
+M19508_xpt3_s_at,16.0,0.0010187341395314939,0.0,MPO from  Human myeloperoxidase gene; exons 1-4./ntype=DNA /annot=exon
+U97105_at,16.0,0.0010110505166507765,0.0,Dihydropyrimidinase related protein-2
+X80230_at,20.0,0.0010032661496415462,0.0,mRNA (clone C-2k) mRNA for serine/threonine protein kinase
+K01911_at,12.0,0.0009875182579218839,0.0,NPY Neuropeptide Y
+L19437_at,12.0,0.0009273157780123411,0.0,TALDO Transaldolase
+M33680_at,12.0,0.0008971929528374206,0.0,26-kDa cell surface protein TAPA-1 mRNA
+J04990_at,16.0,0.0008844086424911008,0.0,CATHEPSIN G PRECURSOR
+J03473_at,16.0,0.0008560502490190852,0.0,ADPRT ADP-ribosyltransferase (NAD+; poly (ADP-ribose) polymerase)
+M21535_at,16.0,0.0008551337852350986,0.0,GB DEF = Erg protein (ets-related gene) mRNA
+D10495_at,12.0,0.0008397176788661967,0.0,PRKCD Protein kinase C; delta
+X52192_at,12.0,0.0008328189622704555,0.0,FES Feline sarcoma (Snyder-Theilen) viral (v-fes)/Fujinami avian sarcoma (PRCII) viral (v-fps) oncogene homolog
+X67951_at,16.0,0.0008288841043789019,0.0,PAGA Proliferation-associated gene A (natural killer-enhancing factor A)
+D26156_s_at,12.0,0.0008145349041687667,0.0,Transcriptional activator hSNF2b
+M91432_at,16.0,0.0008083269510106726,0.0,ACADM Acyl-Coenzyme A dehydrogenase; C-4 to C-12 straight chain
+Y00787_s_at,12.0,0.0007719257786230268,0.0,INTERLEUKIN-8 PRECURSOR
+X63469_at,12.0,0.0007642178509158844,0.0,GTF2E2 General transcription factor TFIIE beta subunit; 34 kD
+L21954_at,12.0,0.0007560052040111028,0.0,PERIPHERAL-TYPE BENZODIAZEPINE RECEPTOR
+M37435_at,12.0,0.0007503542924778263,0.0,CSF1 Colony-stimulating factor 1 (M-CSF)
+U05572_s_at,12.0,0.0007255509250386447,0.0,MANB Mannosidase alpha-B (lysosomal)
+Y08612_at,12.0,0.000705119144324978,0.0,RABAPTIN-5 protein
+Z29067_at,8.0,0.0007004793839849257,0.0,Nek3 mRNA for protein kinase
+X76648_at,12.0,0.0006934498868492708,0.0,GLRX Glutaredoxin (thioltransferase)
+M98399_s_at,12.0,0.0006804619025179863,0.0,CD36 CD36 antigen (collagen type I receptor; thrombospondin receptor)
+X15414_at,12.0,0.0006741177720791955,0.0,ALDR1 Aldehyde reductase 1 (low Km aldose reductase)
+L42379_at,8.0,0.0006698026442122903,0.0,Quiescin (Q6) mRNA; partial cds
+M15395_at,12.0,0.0006618855987419222,0.0,SELL Leukocyte adhesion protein beta subunit
+M68864_at,12.0,0.0006438412243533201,0.0,ORF mRNA
+L33930_s_at,8.0,0.0006394803340991126,0.0,CD24 signal transducer mRNA and 3' region
+U62136_at,8.0,0.0006088973342978954,0.0,Putative enterocyte differentiation promoting factor mRNA; partial cds
+U10868_at,12.0,0.0005912034571518964,0.0,ALDH7 Aldehyde dehydrogenase 7
+X17648_at,8.0,0.0005886317289694982,0.0,GRANULOCYTE-MACROPHAGE COLONY-STIMULATING FACTOR RECEPTOR ALPHA CHAIN PRECURSOR
+X14850_at,8.0,0.0005631643732074906,0.0,HISTONE H2A.X
+J04029_s_at,8.0,0.0005530534344428206,0.0,Keratin 10 type I intermediate filament (KRT10) mRNA
+M95678_at,8.0,0.0005487285533284508,0.0,PLCB2 Phospholipase C; beta 2
+U65928_at,8.0,0.0005297303610120333,0.0,JUN V-jun avian sarcoma virus 17 oncogene homolog
+U40369_rna1_at,8.0,0.00051658766502524,0.0,Spermidine/spermine N1-acetyltransferase (SSAT) gene
+M31166_at,8.0,0.0005159927661306641,0.0,PTX3 Pentaxin-related gene; rapidly induced by IL-1 beta
+X58529_at,8.0,0.00050892322228692,0.0,IGHM Immunoglobulin mu
+L11669_at,8.0,0.0004978736743963845,0.0,Tetracycline transporter-like protein mRNA
+X91911_s_at,12.0,0.0004816772396079395,0.0,Glioma pathogenesis-related protein (GliPR) mRNA
+U16306_at,8.0,0.0004737178117893989,0.0,CSPG2 Chondroitin sulfate proteoglycan 2 (versican)
+L09717_at,8.0,0.00045330117201334175,0.0,LAMP2 Lysosome-associated membrane protein 2 {alternative products}
+X68560_at,8.0,0.0004461333776342969,0.0,SP3 Sp3 transcription factor
+HG987-HT987_at,4.0,0.00044608226409476704,0.0,Mac25
+X56468_at,8.0,0.0004423929940472704,0.0,14-3-3 PROTEIN TAU
+M54992_at,8.0,0.00043028320024152464,0.0,CD72 CD72 antigen
+L07633_at,8.0,0.00042817460507879254,0.0,INTERFERON GAMMA UP-REGULATED I-5111 PROTEIN PRECURSOR
+M21119_s_at,4.0,0.00041747160166891574,0.0,LYZ Lysozyme
+U46006_s_at,8.0,0.00040179255040159837,0.0,GB DEF = Smooth muscle LIM protein (h-SmLIM) mRNA
+U38545_at,8.0,0.0003994393300005851,0.0,ARF-activated phosphatidylcholine-specific phospholipase D1a (hPLD1) mRNA
+M57731_s_at,8.0,0.00039089308534399485,0.0,GRO2 GRO2 oncogene
+X16832_at,8.0,0.0003798068759276629,0.0,CTSH Cathepsin H
+U90549_at,8.0,0.00037028684028996207,0.0,Non-histone chromosomal protein (NHC) mRNA
+U60644_at,8.0,0.00035535812488889725,0.0,HU-K4 mRNA
+X59350_at,8.0,0.0003487132684697532,0.0,CD22 CD22 antigen
+M15796_at,4.0,0.00034758942574461966,0.0,PCNA Proliferating cell nuclear antigen
+HG1862-HT1897_at,4.0,0.00033744098044874974,0.0,Calmodulin Type I
+D38073_at,4.0,0.0003352106382136394,0.0,MCM3 Minichromosome maintenance deficient (S. cerevisiae) 3
+U51990_at,4.0,0.00033144336632936566,0.0,HPrp18 mRNA
+Z69881_at,4.0,0.00032407970796657226,0.0,Adenosine triphosphatase; calcium
+M98045_at,4.0,0.00032304280904276025,0.0,Folylpolyglutamate synthetase mRNA
+Y00433_at,4.0,0.00031453615496555143,0.0,GPX1 Glutathione peroxidase 1
+U56833_at,4.0,0.00031178229326794414,0.0,VHL binding protein-1 (VBP-1) mRNA; partial cds
+U09087_s_at,4.0,0.0003014288176538019,0.0,Thymopoietin beta mRNA
+D26308_at,4.0,0.00030013839852516196,0.0,NADPH-flavin reductase
+U50928_at,4.0,0.0002930023704360234,0.0,PKD2 Autosomal dominant polycystic kidney disease type II
+M23178_s_at,4.0,0.0002884643249282149,0.0,MACROPHAGE INFLAMMATORY PROTEIN 1-ALPHA PRECURSOR
+X55079_rna1_at,4.0,0.00028618141315297043,0.0,GAA gene extracted from Human lysosomal alpha-glucosidase gene exon 1
+U09578_at,4.0,0.0002835422598469054,0.0,MAPKAP kinase (3pK) mRNA
+X58431_rna2_s_at,4.0,0.0002828711548747591,0.0,HOX 2.2 gene extracted from Human Hox2.2 gene for a homeobox protein
+X55990_rna1_at,4.0,0.0002808828155880844,0.0,ECP gene for eosinophil cationic protein
+D63874_at,4.0,0.00027471421878188086,0.0,HMG1 High-mobility group (nonhistone chromosomal) protein 1
+Z36531_at,4.0,0.00027450803121080973,0.0,FGL1 Fibrinogen-like 1
+U83461_at,4.0,0.00027150023253149887,0.0,Putative copper uptake protein (hCTR2) mRNA
+M19045_f_at,4.0,0.00027089387098740007,0.0,LYZ Lysozyme
+HG2981-HT3127_s_at,4.0,0.00026828503083119046,0.0,Epican; Alt. Splice 11
+M96803_at,4.0,0.0002631812455618835,0.0,SPTBN1 Spectrin; beta; non-erythrocytic 1
+U10485_at,4.0,0.0002619485491523231,0.0,Lymphoid-restricted membrane protein (Jaw1) mRNA
+J04456_at,4.0,0.0002615609625899361,0.0,LGALS1 Ubiquinol-cytochrome c reductase core protein II
+U73737_at,4.0,0.0002552174037996447,0.0,GTBP DNA G/T mismatch-binding protein
+D87452_at,4.0,0.00025056623309389735,0.0,KIAA0263 gene
+M13452_s_at,4.0,0.0002501265473319934,0.0,LMNA Lamin A
+X68688_rna1_s_at,4.0,0.0002465961297081441,0.0,ZNF33B gene
+U94855_at,4.0,0.0002413283907852875,0.0,Translation initiation factor 3 47 kDa subunit mRNA
+X69111_at,4.0,0.0002386797183836895,0.0,ID3 Inhibitor of DNA binding 3; dominant negative helix-loop-helix protein
+U18062_at,4.0,0.00023796344326127805,0.0,TFIID subunit TAFII55 (TAFII55) mRNA
+X77748_at,4.0,0.0002362397854720994,0.0,GRM3 Glutamate receptor; metabotropic 3
+X62535_at,4.0,0.00023535517367139532,0.0,DAGK1 Diacylglycerol kinase; alpha (80kD)
+AB002559_at,4.0,0.00023399165409896606,0.0,Hunc18b2
+M92439_at,4.0,0.00021998334014513746,0.0,130 KD LEUCINE-RICH PROTEIN
+J04615_at,4.0,0.00021558644658767597,0.0,SNRPN Small nuclear ribonucleoprotein polypeptide N
+M80563_at,4.0,0.0002143460832406652,0.0,PLACENTAL CALCIUM-BINDING PROTEIN
+U77948_at,4.0,0.00021348433299353558,0.0,KAI1 Kangai 1 (suppression of tumorigenicity 6; prostate; CD82 antigen (R2 leukocyte antigen; antigen detected by monoclonal and antibody IA4))
+L41559_at,4.0,0.0002132567981374151,0.0,PCBD 6-pyruvoyl-tetrahydropterin synthase/dimerization cofactor of hepatocyte nuclear factor 1 alpha (TCF1)
+U32944_at,4.0,0.0002088898769600709,0.0,Cytoplasmic dynein light chain 1 (hdlc1) mRNA
+D16469_at,4.0,0.00020750746161957615,0.0,ORF; Xq terminal portion
+L28010_at,4.0,0.00020678710529850556,0.0,HnRNP F protein mRNA
+X12447_at,4.0,0.0002065281853160153,0.0,ALDOA Aldolase A
+X64364_at,4.0,0.00020064366341848348,0.0,BSG Basigin
+X99585_at,4.0,0.0001952620791189319,0.0,SMT3B protein
+X15357_at,4.0,0.0001951757162174688,0.0,GB DEF = Natriuretic peptide receptor (ANP-A receptor)
+M15059_at,4.0,0.00019396522314615047,0.0,FCER2 Fc fragment of IgE; low affinity II; receptor for (CD23A)
+U41813_at,4.0,0.00019255377789486632,0.0,HOXA9 Homeo box A9
+D13627_at,4.0,0.00019231677833710876,0.0,KIAA0002 gene
+X06272_at,4.0,0.00019187726122436616,0.0,SRPR Signal recognition particle receptor ('docking protein')
+D87076_at,4.0,0.00019175163973021437,0.0,KIAA0239 gene; partial cds
+M80254_at,4.0,0.00019028520787250976,0.0,PEPTIDYL-PROLYL CIS-TRANS ISOMERASE; MITOCHONDRIAL PRECURSOR
+M98539_at,4.0,0.00018978431460028048,0.0,Prostaglandin D2 synthase gene
+L11672_r_at,4.0,0.0001886407220555526,0.0,ZNF91 Zinc finger protein 91 (HPF7; HTF10)
+D86967_at,4.0,0.00018626194655013494,0.0,KIAA0212 gene
+L20010_at,4.0,0.0001844119868392512,0.0,HCF1 gene related mRNA sequence
+X05130_s_at,4.0,0.00017951670029107408,0.0,P4HB Procollagen-proline; 2-oxoglutarate 4-dioxygenase (proline 4-hydroxylase); beta polypeptide (protein disulfide isomerase; thyroid hormone binding protein p55)
+J03589_at,4.0,0.00017865954331475623,0.0,UBIQUITIN-LIKE PROTEIN GDX
+U19713_s_at,4.0,0.00017751722609342084,0.0,Allograft inflammatory factor-1 (AIF-1) mRNA
+D86970_at,4.0,0.0001721711458813173,0.0,KIAA0216 gene
+M29551_at,4.0,0.00016864385453017636,0.0,SERINE/THREONINE PROTEIN PHOSPHATASE 2B CATALYTIC SUBUNIT; BETA ISOFORM
+M59820_at,4.0,0.0001682183664189238,0.0,CSF3R Colony stimulating factor 3 receptor (granulocyte)
+K01396_at,4.0,0.00016424739176815285,0.0,PI Protease inhibitor 1 (anti-elastase); alpha-1-antitrypsin
+L38608_at,4.0,0.00015779404538103986,0.0,ALCAM Activated leucocyte cell adhesion molecule
+U82759_at,4.0,0.0001208435257986771,0.0,GB DEF = Homeodomain protein HoxA9 mRNA
