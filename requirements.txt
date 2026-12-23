@@ -1,7 +1,15 @@
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
-scipy
-umap-learn
+# Python 3.14.5 ile test edilen sürümler (pip install -r requirements.txt)
+kagglehub==1.0.3
+requests==2.34.2
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+statsmodels==0.14.6
+matplotlib==3.10.9
+seaborn==0.13.2
+joblib==1.5.3
+imbalanced-learn==0.14.2
+optuna==5.1.0
+shap==0.54.1
+torch==2.16.0

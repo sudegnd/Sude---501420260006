@@ -1,1 +1,29 @@
-*.csv
+# Ham veri ve büyük ikili dosyalar (depoya konmaz; src/00_download_data.py ile indirilir)
+data/
+*.zip
+*.gz
+*.tar*
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Ders belgeleri ve kişisel çalışma dosyaları
+PROMT.md
+PROMPT.md
+sonvize.pdf
+son vize.pdf
+vizeson.pdf
+yönerge.pdf
+yonerge.pdf
+
+# Çalıştırma günlüğü
+outputs/run.log
+
+# Python ortamı
+__pycache__/
+*.pyc
+.venv/
+
+# Grafik PDF'leri yüklenebilsin (yukarıdaki kurallar bunları kapsamaz; açıkça izin)
+!outputs/figures/*.pdf
